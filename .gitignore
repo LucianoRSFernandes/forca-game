@@ -1,0 +1,20 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Maven target directory
+target/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# OS generated files
+.classpath
+.project
+.settings/
+.vscode/
